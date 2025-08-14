@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s;
+}
+:root {
+  --bg: #f4f4f4;
+  --text: #333;
+  --card-bg: #fff;
+  --primary: #4caf50;
+}
+body.dark {
+  --bg: #121212;
+  --text: #f4f4f4;
+  --card-bg: #1e1e1e;
+  --primary: #00b894;
+}
+header {
+  padding: 1rem;
+  background: var(--primary);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav {
+  display: flex;
+  gap: 10px;
+}
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background: var(--card-bg);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+button {
+  background: var(--primary);
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+button:hover {
+  opacity: 0.9;
+}
+form {
+  margin-bottom: 1rem;
+  display: flex;
+  gap: 10px;
+}
+input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+ul {
+  list-style: none;
+}
+li {
+  background: var(--bg);
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.delete {
+  background: red;
+}
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+.theme-toggle {
+  margin-top: 10px;
+  background: #333;
+}
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(120px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+.kpi {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.kpi-label {
+  font-size: 12px;
+  opacity: 0.8;
+}
+.kpi-value {
+  font-size: 24px;
+  font-weight: bold;
+}
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+.report-table th,
+.report-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+.report-table tbody tr:hover {
+  background: rgba(0, 0, 0, 0.04);
+}
+#exportPdfBtn,
+#exportCsvBtn {
+  margin-top: 12px;
+}
+@media (max-width: 768px) {
+  .kpis {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #e0e0e0;
+}
+.login-container {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  width: 300px;
+  text-align: center;
+}
+.error-msg {
+  color: red;
+  margin-top: 10px;
+}

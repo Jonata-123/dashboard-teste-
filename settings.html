@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Configurações</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Configurações</h1>
+      <nav>
+        <a href="dashboard.html">Home</a>
+        <a href="settings.html">Configurações</a>
+        <a href="reports.html">Relatórios</a>
+        <button id="logoutBtn">Sair</button>
+      </nav>
+    </header>
+
+    <div class="container">
+      <h2>Alterar Senha</h2>
+      <form id="changePasswordForm">
+        <input
+          type="password"
+          id="newPassword"
+          placeholder="Nova senha"
+          required
+        />
+        <button type="submit">Alterar</button>
+      </form>
+    </div>
+
+    <div class="container">
+      <h2>Adicionar Novo Usuário</h2>
+      <form id="addUserForm">
+        <input
+          type="text"
+          id="newUsername"
+          placeholder="Novo usuário"
+          required
+        />
+        <input
+          type="password"
+          id="newUserPassword"
+          placeholder="Senha"
+          required
+        />
+        <button type="submit">Adicionar</button>
+      </form>
+    </div>
+
+    <div class="container">
+      <h2>Tema</h2>
+      <button id="themeBtn">Alternar Tema</button>
+    </div>
+
+    <script src="theme.js"></script>
+    <script src="settings.js"></script>
+  </body>
+</html>

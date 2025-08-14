@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Relatórios</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Relatórios</h1>
+      <nav>
+        <a href="dashboard.html">Home</a>
+        <a href="settings.html">Configurações</a>
+        <a href="reports.html">Relatórios</a>
+        <button id="logoutBtn">Sair</button>
+      </nav>
+    </header>
+
+    <div class="container">
+      <h2>Filtros de Data</h2>
+      <label>De: <input type="date" id="filterStart" /></label>
+      <label>Até: <input type="date" id="filterEnd" /></label>
+      <button id="applyFilter">Aplicar</button>
+    </div>
+
+    <div class="container" id="reportArea">
+      <h2>Visão Geral</h2>
+      <div class="kpis">
+        <div class="kpi">
+          <span class="kpi-label">Total</span
+          ><span class="kpi-value" id="kpiTotal">0</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">Concluídas</span
+          ><span class="kpi-value" id="kpiDone">0</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">Pendentes</span
+          ><span class="kpi-value" id="kpiOpen">0</span>
+        </div>
+        <div class="kpi">
+          <span class="kpi-label">Conclusão (%)</span
+          ><span class="kpi-value" id="kpiRate">0%</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2>Tarefas por Dia (últimos 7 dias)</h2>
+      <canvas id="lineLast7"></canvas>
+    </div>
+
+    <div class="container">
+      <h2>Concluídas por Mês (últimos 6 meses)</h2>
+      <canvas id="barLast6"></canvas>
+    </div>
+
+    <div class="container">
+      <h2>Detalhamento</h2>
+      <table class="report-table" id="tasksTable">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Tarefa</th>
+            <th>Status</th>
+            <th>Criada em</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <button id="exportPdfBtn">Exportar PDF</button>
+      <button id="exportCsvBtn">Exportar CSV</button>
+    </div>
+
+    <script src="theme.js"></script>
+    <script src="reports.js"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Dashboard</h1>
+      <nav>
+        <a href="dashboard.html">Home</a>
+        <a href="settings.html">Configurações</a>
+        <a href="reports.html">Relatórios</a>
+        <button id="logoutBtn">Sair</button>
+      </nav>
+    </header>
+
+    <div class="container">
+      <h2>Adicionar Tarefas</h2>
+      <form id="taskForm">
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="Digite uma tarefa"
+          required
+        />
+        <button type="submit" id="themeBtn">Adicionar</button>
+      </form>
+      <ul id="taskList"></ul>
+      <button class="theme-toggle" id="themeBtn">Alternar Tema</button>
+    </div>
+
+    <div class="container">
+      <h2>Relatórios</h2>
+      <canvas id="tasksChart" height="100"></canvas>
+    </div>
+
+    <script src="theme.js"></script>
+    <script src="dashboard.js"></script>
+  </body>
+</html>
